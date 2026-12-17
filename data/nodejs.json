@@ -1,8 +1,8 @@
 {
   "language": "nodejs",
   "label": "Node.js",
-  "version": "26.15.0",
-  "updatedAt": "2026-12-17T01:11:19.363Z",
+  "version": "26.15.1",
+  "updatedAt": "2026-12-17T23:14:06.533Z",
   "categories": [
     {
       "name": "Debug & Testing",
