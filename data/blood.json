@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.21",
-  "updatedAt": "2026-12-24T00:49:37.762Z",
+  "version": "0.0.22",
+  "updatedAt": "2026-12-24T23:49:49.058Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -34,7 +34,7 @@
         {
           "name": "std.copy",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/copy.blood",
-          "description": "`T: std.Copy` is the bitwise bound: copying is one load, never a heap allocation. A heap owner (`str`, `buf`, `Vec`, `Map`, or anything holding one), a refer...",
+          "description": "`T: std.Copy` is the bitwise bound: copying is one load, never a heap allocation. A heap owner (`str`, `buf`, `Vec`, `Map`, `Set`, or anything holding one), ...",
           "status": "experimental"
         },
         {
@@ -141,7 +141,7 @@
         {
           "name": "std.asserts",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/asserts.blood",
-          "description": "A test's checks. `assert e` calls `check` with the check's origin site index (`0` when absent) and whether `e` held. Tests, bodies declaring `needs { std.tes...",
+          "description": "A test's checks. An explicit `Asserts.check(site, ok)` calls the selected provider. In a test, a body declaring `needs { std.test.Asserts }`, or a lexical `p...",
           "status": "experimental"
         },
         {
