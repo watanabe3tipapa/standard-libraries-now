@@ -83,6 +83,19 @@
 - Go モジュール数: 250 → 248（`runtime/cgo` 等を CGO_ENABLED=0 により除外）
 - 全言語合計: 672 → 670
 
+## Phase 9: MoonBit / Blood クローラー追加 ✅
+
+| 言語    | モジュール数 | カテゴリ数 | バージョン | データソース                                      |
+|---------|-------------|-----------|-----------|---------------------------------------------------|
+| MoonBit | 122         | 9         | 0.1.20261223 | mooncakes.io `module_index.json`（`moonbitlang/core`） |
+| Blood   | 66          | 7         | 0.0.21    | `anomalyco/blood` の `std/`（GitHub API ツリー）    |
+
+- MoonBit: mooncakes.io の manifest から最新 core バージョンを取得し、`module_index.json` に載る公開（ドキュメント化済み）パッケージのみを採用。説明文は GitHub の `README.mbt.md` / `README.md` 先頭段落（無ければ汎用文）
+- Blood: `std/` トップレベルの単一ファイル（`std/<name>.blood`）とディレクトリを1モジュールに統合し `std.<name>` と表示。説明文は先頭の `///` ドキュメントコメント。`pkg/` は first-party パッケージ群のため対象外
+- Blood は early pre-alpha のため全モジュールを `status: experimental` とした
+- 全7言語・計863モジュール。`crawl:moonbit` / `crawl:blood` スクリプトと `crawl:all` に組み込み済み
+- GitHub API のレート制限対策として、Actions のクロールステップに `GH_TOKEN` を渡すようにした（未設定時は未認証で動作）
+
 ## 本番URL
 
 <https://watanabe3tipapa.github.io/standard-libraries-now/>

@@ -1,0 +1,439 @@
+{
+  "language": "blood",
+  "label": "Blood",
+  "version": "0.0.21",
+  "updatedAt": "2026-12-24T00:49:37.762Z",
+  "categories": [
+    {
+      "name": "Collections & Data Structures",
+      "modules": [
+        {
+          "name": "std.algebra",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/algebra",
+          "description": "Algebraic and transforming operations on `std.Map`: `union_with`, `intersection_with`, `difference`, `map_values`, and `filter`. Consuming parameters are tak...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.arena",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/arena.blood",
+          "description": "Typed-ID dense arena (`Arena<Id, T>`) paired with the `Ordinal` trait, so compiler passes and data structures never mix bare `u32`/`u64` indices across disti...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.btree",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/btree",
+          "description": "An ordered map (`std.BTreeMap<K, V>`) and ordered set (`std.BTreeSet<T>`) backed by an arena-indexed B-tree (`B = 16`, `MIN_KEYS = 15`, `MAX_KEYS = 31`). Nod...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.bytes",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/bytes.blood",
+          "description": "std.bytes: the I/O byte buffer the OS fills in place, and offset views into it. A `Bytes` owns its bytes in a `buf<u8>`; readers only ever see `0..len`, so t...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.copy",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/copy.blood",
+          "description": "`T: std.Copy` is the bitwise bound: copying is one load, never a heap allocation. A heap owner (`str`, `buf`, `Vec`, `Map`, or anything holding one), a refer...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.gen",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/gen.blood",
+          "description": "std.gen: property-test generation over `std.Tape` through the `@prelude` `std.Gen` service. One `take_tape` / `put_tape` pair wraps each draw step so nested ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.heap",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/heap",
+          "description": "Priority queue (`std.BinaryHeap<T>`) backed by an implicit 4-ary max-heap in `Vec<T>`, plus the `std.Reverse<T>` order wrapper for min-heaps without branchin...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.iter",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/iter.blood",
+          "description": "Pull cursors (`std.Iter<T>`) and self-contained value cursor structs. Contiguous containers (`[T]`, `[T; N]`, `Vec<T>`) iterate by place projection in `for`;...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.map",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/map.blood",
+          "description": "A map of keys and values in two parallel dense buffers, indexed by an aligned 16-way SIMD SwissTable (`simd<u8, 16>` + `simd_movemask` / `vpmovmskb`): 1-byte...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.option",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/option.blood",
+          "description": "A value that may be missing, kept as data (a struct field, a map value). A function that can find nothing fails with `std.NotFound` instead of returning `None`.",
+          "status": "experimental"
+        },
+        {
+          "name": "std.option_ops",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/option_ops.blood",
+          "description": "The combinators that turn a four-line `match` on an `Option` or a `Result` into one call. Each takes the option or result by move only when it hands back wha...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.ord",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/ord.blood",
+          "description": "`o`, or `other` when `o` is `Equal`: a second key for a sort's tie-break, so a two-key sort is one expression. `paths.sort_by(|a: Path, b: Path| -> std.Order...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.patch",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/patch",
+          "description": "Three-state field patch distinguishing an omitted update from an explicit clear or value. Domain-neutral representation shared across JSON (`PATCH`), SQL (`S...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.result",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/result.blood",
+          "description": "An outcome kept as data (a job's result in a list). A function that just fails declares `fails` instead of returning a `Result`. `Ok` orders before `Err`. A ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.slice",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/slice.blood",
+          "description": "`len` copies of `init` in the caller's arena. A slice of slices takes its `init` by `move`, so it declares its own `@intrinsic(\"region_slice_new\")`.",
+          "status": "experimental"
+        },
+        {
+          "name": "std.slot_map",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/slot_map.blood",
+          "description": "Dense storage with stable, generation-checked keys (`SlotMap<T>`). [[SlotMap.insert]] picks the key, so finding a value is two array reads instead of a hash ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.soa",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/soa.blood",
+          "description": "Structure-of-Arrays companion derive (`@derive(std.SoA)`). For a non-empty, non-linear struct `T` (including generic structs) with no field-level `@align`, e...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.sort",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/sort.blood",
+          "description": "Key-extracted stable sorting for slices and `Vec<T>`: extracts each item's key once (`O(n)` calls to `key`), sorts contiguous `(key, index)` pairs stably via...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.tuple",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/tuple.blood",
+          "description": "Tuples compare, order, hash, show, and default element-by-element in source order so `@derive(Eq, Ord, Hash, Show, Default)` accepts tuple fields and `Map`/`...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.vec",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/vec.blood",
+          "description": "Containers on the owned buffer `buf<T>`: a headerless 24 B `{ ptr, len, cap }` with no reference count, so `.clone()` on an owner deep-copies its items and n...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.worklist",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/worklist.blood",
+          "description": "Dense-or-sparse `u32` ID set (`std.IdSet`) and deduplicated FIFO `u64` worklist (`std.Worklist`). Both types share a single hybrid membership table backed by...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Tooling, Testing & Graphics",
+      "modules": [
+        {
+          "name": "std.asserts",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/asserts.blood",
+          "description": "A test's checks. `assert e` calls `check` with the check's origin site index (`0` when absent) and whether `e` held. Tests, bodies declaring `needs { std.tes...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.cli",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/cli",
+          "description": "Shell completions for a `Spec`: one self-contained script per shell, generated from the same command tree, flags, aliases and value hints the parser and the ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.draw",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/draw.blood",
+          "description": "`std.Draw`: deterministic, ShortLex-shrink-friendly value generation from `std.Tape`, with a pure `quote`-based `@derive(std.Draw)` deriver for structs and e...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.log",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/log.blood",
+          "description": "Zero-dependency structured logging and tracing facade (`std.Log`).",
+          "status": "experimental"
+        },
+        {
+          "name": "std.sim",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/sim",
+          "description": "std.sim.SimHost: deterministic simulation environment driven by one `std.Tape` and one virtual clock. Each stateful store (`SimTapeStore`, `SimClockStore`, `...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.test",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/test.blood",
+          "description": "Standard stateless test layers for `std.sys` services.",
+          "status": "experimental"
+        },
+        {
+          "name": "std.ws",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/ws",
+          "description": "Compiler or lint stage that produced a diagnostic.",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Math & Numerics",
+      "modules": [
+        {
+          "name": "std.bigint",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/bigint.blood",
+          "description": "Arbitrary-precision signed integers as base-2^64 limbs, least significant first. Canonical form: no leading zero limb, and zero is `limbs.len() == 0` with `n...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.bit",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/bit",
+          "description": "Type-safe bitflags: the `std.BitFlags` trait, its pure-`std` `@derive(std.BitFlags)` generator (`std.meta.derive_bitflags`), `std.Flags<E>` (`u64`), and the ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.bits",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/bits.blood",
+          "description": "Exact bit operations on the integers: the double-width product as `hi * 2^width + lo` (`mul_wide`, and its exact inverse `div_rem_wide` for `u64`, since ther...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.cpu",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/cpu.blood",
+          "description": "Runtime CPU feature probes for safe SIMD and kernel dispatch. Each probe inspects the running processor once per compilation unit via an atomic monotonic cac...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.math",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/math.blood",
+          "description": "Float math as methods on `f32` and `f64`: classification (`is_nan`, `is_infinite`, `is_finite`), constants (`PI`, `TAU`, `HALF_PI`, `INV_PI`, `E`, `NAN`, `IN...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.num",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/num.blood",
+          "description": "The Blood standard library. Every store has it under `std`, written by `blood init` and when a front end creates a store. Name an item by its full path, `std...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.rand",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/rand.blood",
+          "description": "Seeded pseudo-random numbers: SplitMix64 (Steele, Lea and Flood, 2014), the generator Java's `SplittableRandom` uses. Pure and deterministic, so the same see...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.simd",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/simd.blood",
+          "description": "Building and reading `simd<T, N>` vectors. A vector's `+ - * /`, `& | ^ ~` and `<< >>` are its own operators and work lane by lane (`+ - *` checked per lane,...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Compression & Crypto",
+      "modules": [
+        {
+          "name": "std.bind",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/bind",
+          "description": "Compact, canonical, strictly positional binary codec for image-pinned or caller-enveloped blobs (caches, intra-process handoffs, and lockstep frames). Struct...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.compress",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/compress",
+          "description": "RFC 1950/1951. Raw DEFLATE, zlib, gzip members and PNG share this one decoder, which keeps the output itself as the 32 KiB history. The encoder uses LZ77 has...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.crypto",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/crypto",
+          "description": "> [!WARNING] > **`std.crypto` is early pre-alpha and unaudited. Do not use it in production.** APIs will change. > The automated checks below are not an inde...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.hash",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/hash.blood",
+          "description": "Blood's BLAKE3 implementation in `std.hash` is EARLY PRE-ALPHA and UNAUDITED. Do not use it in production. APIs will change. std.hash: BLAKE3, byte-equal to ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.hash_fast",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/hash_fast.blood",
+          "description": "Fast, non-cryptographic hashes. Do not use them with attacker-controlled inputs. Blood's BLAKE3 implementation in `std.hash` is EARLY PRE-ALPHA and UNAUDITED...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Concurrency & Runtime",
+      "modules": [
+        {
+          "name": "std.core",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/core.blood",
+          "description": "Text for people: `show` appends `x` to `s`. A format string literal is the short form and lowers to these calls: `\"tok: $path: $bad\\n\"` builds one `str` by s...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.hot",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/hot.blood",
+          "description": "Owned state shared across hot-reload generations and opaque C-ABI callbacks. Handles are opaque 64-bit `(image_tag28 << 36) | (slot_gen20 << 16) | slot16` to...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.meta",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/meta.blood",
+          "description": "Compile-time reflection and AST building for `@deriver` functions (`std.meta`). A trait's `@deriver(f)` names a pure, `@budget`-bounded function `fn(Schema) ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.perf",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/perf.blood",
+          "description": "Performance counters, RSS probes, hardware PMU handles, and timing spans that a program reads about itself. They observe the run rather than external world s...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.rt",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/rt",
+          "description": "std.rt's arena: the per-thread bump pointer every `region { }` hands scratch memory from, plus 1 MiB chained slab segments (`slab_*`). One arena per thread, ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.sync",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/sync",
+          "description": "Width-typed atomics (`u8`/`i8`/`u16`/`i16`/`u32`/`i32`/`u64`/`i64`/`bool`), memory fences.",
+          "status": "experimental"
+        },
+        {
+          "name": "std.tape",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/tape.blood",
+          "description": "std.tape: the recorded choice stream behind property tests, `@derive(std.Draw)`, chaos service fakes and `std.sim`. One `std.Tape` records every choice a run...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.tasks",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/tasks.blood",
+          "description": "Structured concurrency: `Tasks`, linear `Task<T, E>`, `CancelToken`, `ScopeFrame`, `Tasks.Deterministic`, `PoolTasks` (work-stealing scheduler layer), `par_m...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Text, Encoding & Web",
+      "modules": [
+        {
+          "name": "std.enc",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/enc.blood",
+          "description": "std.enc: hex, base32, base64 and percent-encoding. Decoding fails with `Malformed { at }` at a byte offset of the input. The base32 and base64 decoders appen...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.json",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/json.blood",
+          "description": "JSON text. [[std.Json]] says how `@derive(std.Json)` reads and writes a type, and [[std.json.Attrs]] what `@std.Json(..)` can change about it. Choosing a `st...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.mime",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/mime.blood",
+          "description": "General extension-to-MIME media type lookup (`std.mime`). Maps common file extensions and paths to bare `type/subtype` strings (IANA-registered and conventio...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.parse",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/parse.blood",
+          "description": "std.num: reading numbers from text. Errors point at bytes: `Malformed { at }` is the first byte that isn't part of the number (`s.len` when the number is mis...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.text",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/text.blood",
+          "description": "std.text: core `str` primitives, scanning, trimming, replacement, and repetition. Offsets and lengths are bytes, and a `str` is always valid UTF-8. A format ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.unicode",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/unicode.blood",
+          "description": "std.text Unicode: grapheme clusters (UAX #29), terminal cell width (UAX #11 East Asian Width plus UTS #51 emoji presentation, ZWJ sequences and VS16) and sim...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.url",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/url.blood",
+          "description": "std.url: WHATWG URL parsing, serialization, resolution, query decoding, and building. `parse` (and `parse_bytes` for raw UTF-8 `[u8]`), `resolve`, and `Url.r...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.utf16",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/utf16.blood",
+          "description": "std.utf16: the lossless UTF-16 / WTF-8 codec. UTF-16 is the code-unit view Windows and the JSON/JS world hand around: a BMP scalar is one `u16`, an astral sc...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.uuid",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/uuid.blood",
+          "description": "std.Uuid: 128-bit identifiers (RFC 9562). `std.Uuid.v7()` is the default: 48 bits of Unix milliseconds, then random bits, so ids sort by when they were made ...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "OS, Host & FFI",
+      "modules": [
+        {
+          "name": "std.ffi",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/ffi",
+          "description": "A C function pointer held as data: the slot a C vtable, listener table or callback record stores, in the shape C reads it. `CFn<F>` is one sealed word, an ad...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.fs_ops",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/fs_ops.blood",
+          "description": "Ergonomic filesystem helpers over `std.os`, `std.path` and `std.sys.Fs`: creating parent directories without hand-rolled slash scans, atomic temp-write + ren...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.io",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/io.blood",
+          "description": "Bounded streaming line readers: the line rule of `std.text.lines` (`\\n` ends a line, one `\\r` immediately before `\\n` or EOF dropped, mid-line `\\r` kept) app...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.mem",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/mem.blood",
+          "description": "Memory that is all freed together. `provide { Arena } { .. }` opens a fresh arena for its body and frees it on every exit; `region { .. }` is the same block ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.os",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/os.blood",
+          "description": "std.os: the system C library as an `extern service`, plus linear OS descriptors (`Fd`) and `Errno`. Callers declare `needs { std.os.Libc }`; production code ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.path",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/path.blood",
+          "description": "std.path: lexical normalization, relative paths, Windows/POSIX path flavors, and symlink-aware resolution over UTF-8 paths, beside the base POSIX operations ...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.sys",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/sys.blood",
+          "description": "The program's time: a monotonic clock, wall-clock UTC, the local time zone, and pausing. Fake it with `std.sys.Clock.Fixed` (all zero, sleeps return at once)...",
+          "status": "experimental"
+        },
+        {
+          "name": "std.time",
+          "url": "https://github.com/anomalyco/blood/blob/dev/std/time.blood",
+          "description": "std.time: civil dates in the proleptic Gregorian calendar, for every `i32` year. Day numbers count from 1970-01-01 (day 0). The conversions use Neri-Schneide...",
+          "status": "experimental"
+        }
+      ]
+    }
+  ]
+}

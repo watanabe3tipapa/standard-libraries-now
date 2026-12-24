@@ -1,0 +1,785 @@
+{
+  "language": "moonbit",
+  "label": "MoonBit",
+  "version": "0.1.20261223",
+  "updatedAt": "2026-12-24T00:49:36.817Z",
+  "categories": [
+    {
+      "name": "CLI & Application",
+      "modules": [
+        {
+          "name": "abort",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/abort",
+          "description": "This package preserves the deprecated `@abort.abort` API for compatibility. Use `abort(message)` from the prelude instead; no package import is needed.",
+          "status": "stable"
+        },
+        {
+          "name": "argparse",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/argparse",
+          "description": "Declarative argument parsing for MoonBit.",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Async, I/O & System",
+      "modules": [
+        {
+          "name": "archive/zip",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/archive/zip",
+          "description": "Package moonbitlang/core/archive/zip",
+          "status": "stable"
+        },
+        {
+          "name": "async",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async",
+          "description": "Packages under this directory provide basic asynchronous IO functionality for MoonBit, as well as useful asynchronous programming facilities. Currently, this...",
+          "status": "stable"
+        },
+        {
+          "name": "async/aqueue",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/aqueue",
+          "description": "An asynchronous, single-process queue for passing values between tasks in the same task group. `@aqueue.Queue` is the fundamental primitive for fan-in / fan-...",
+          "status": "stable"
+        },
+        {
+          "name": "async/cond_var",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/cond_var",
+          "description": "A condition variable is a **notification primitive**. Tasks call `wait()` to park themselves; other tasks call `signal()` to wake one parked task, or `broadc...",
+          "status": "stable"
+        },
+        {
+          "name": "async/external_loop_integration",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/external_loop_integration",
+          "description": "Package moonbitlang/core/async/external_loop_integration",
+          "status": "stable"
+        },
+        {
+          "name": "async/fs",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/fs",
+          "description": "Asynchronous file system operations for MoonBit. This package provides comprehensive APIs for working with files, directories, and file metadata.",
+          "status": "stable"
+        },
+        {
+          "name": "async/http",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/http",
+          "description": "HTTP support for `moonbitlang/core/async`.",
+          "status": "stable"
+        },
+        {
+          "name": "async/io",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/io",
+          "description": "This package defines asynchronous byte and text streams for MoonBit. Binary I/O uses `BinaryReader` and `BinaryWriter`; text I/O uses `TextReader` and `TextW...",
+          "status": "stable"
+        },
+        {
+          "name": "async/js_async",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/js_async",
+          "description": "Package moonbitlang/core/async/js_async",
+          "status": "stable"
+        },
+        {
+          "name": "async/os_error",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/os_error",
+          "description": "Package moonbitlang/core/async/os_error",
+          "status": "stable"
+        },
+        {
+          "name": "async/process",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/process",
+          "description": "Asynchronous process spawning and management for MoonBit with support for pipes, environment variables, and I/O redirection.",
+          "status": "stable"
+        },
+        {
+          "name": "async/raw_fd",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/raw_fd",
+          "description": "Package moonbitlang/core/async/raw_fd",
+          "status": "stable"
+        },
+        {
+          "name": "async/runtime_internal",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/runtime_internal",
+          "description": "Package moonbitlang/core/async/runtime_internal",
+          "status": "stable"
+        },
+        {
+          "name": "async/semaphore",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/semaphore",
+          "description": "A counting semaphore for limiting concurrency, building mutexes, and signaling between tasks. A `Semaphore` holds an integer count of **permits**: `acquire` ...",
+          "status": "stable"
+        },
+        {
+          "name": "async/shell",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/shell",
+          "description": "`@shell` is a small, shell-free process EDSL: everything you use a shell for — running commands, pipes, redirects, exit-code logic, glob expansion — as a lib...",
+          "status": "stable"
+        },
+        {
+          "name": "async/signal",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/signal",
+          "description": "Package moonbitlang/core/async/signal",
+          "status": "stable"
+        },
+        {
+          "name": "async/socket",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/socket",
+          "description": "Package moonbitlang/core/async/socket",
+          "status": "stable"
+        },
+        {
+          "name": "async/stdio",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/stdio",
+          "description": "Package moonbitlang/core/async/stdio",
+          "status": "stable"
+        },
+        {
+          "name": "async/tls",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/tls",
+          "description": "Package moonbitlang/core/async/tls",
+          "status": "stable"
+        },
+        {
+          "name": "async/tty",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/tty",
+          "description": "Use `@tty` on native targets to read and write the controlling terminal's VT byte stream and handle window resizes. On Windows, resize events require raw mod...",
+          "status": "stable"
+        },
+        {
+          "name": "async/types",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/types",
+          "description": "Package moonbitlang/core/async/types",
+          "status": "stable"
+        },
+        {
+          "name": "async/websocket",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/async/websocket",
+          "description": "This module provides RFC 6455-compliant WebSocket client and server support for `moonbitlang/core/async`.",
+          "status": "stable"
+        },
+        {
+          "name": "env",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/env",
+          "description": "This package provides utilities for interacting with the runtime environment, including access to command line arguments, current time, and working directory...",
+          "status": "stable"
+        },
+        {
+          "name": "net/url",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/net/url",
+          "description": "Package `net/url` parses, validates, constructs, resolves, and formats RFC 3986 URLs (URI references) and `application/x-www-form-urlencoded` query strings.",
+          "status": "stable"
+        },
+        {
+          "name": "path",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/path",
+          "description": "Package moonbitlang/core/path",
+          "status": "stable"
+        },
+        {
+          "name": "path/error",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/path/error",
+          "description": "Package moonbitlang/core/path/error",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Collections",
+      "modules": [
+        {
+          "name": "array",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/array",
+          "description": "This package provides array manipulation utilities for MoonBit, including fixed-size arrays (`FixedArray`), dynamic arrays (`Array`), and array views (`Array...",
+          "status": "stable"
+        },
+        {
+          "name": "buffer",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/buffer",
+          "description": "A growable byte buffer for building binary data and serializing values. Supports writing integers, floats, strings, and raw bytes in both big-endian and litt...",
+          "status": "stable"
+        },
+        {
+          "name": "deque",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/deque",
+          "description": "A double-ended queue backed by a growable ring buffer. Supports O(1) amortized push/pop at both ends and O(1) random access, similar to C++ `std::deque` and ...",
+          "status": "stable"
+        },
+        {
+          "name": "hashmap",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hashmap",
+          "description": "A mutable hash map based on a Robin Hood hash table.",
+          "status": "stable"
+        },
+        {
+          "name": "hashset",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hashset",
+          "description": "A mutable hash set based on a Robin Hood hash table.",
+          "status": "stable"
+        },
+        {
+          "name": "immut/hashmap",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/hashmap",
+          "description": "A persistent hash map based on hash array mapped tries (HAMT). All operations return new maps, leaving the original unchanged.",
+          "status": "stable"
+        },
+        {
+          "name": "immut/hashset",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/hashset",
+          "description": "This package provides an immutable hash-based set implementation using Hash Array Mapped Trie (HAMT) data structure. Unlike the mutable `Set` type, this prov...",
+          "status": "stable"
+        },
+        {
+          "name": "immut/priority_queue",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/priority_queue",
+          "description": "A priority queue is a data structure capable of maintaining maximum/minimum values at the front of the queue, which may have other names in other programming...",
+          "status": "stable"
+        },
+        {
+          "name": "immut/sorted_map",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/sorted_map",
+          "description": "An immutable tree map based on size balanced tree.",
+          "status": "stable"
+        },
+        {
+          "name": "immut/sorted_set",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/sorted_set",
+          "description": "ImmutableSet is an immutable, persistent implementation of the set structure (each operation returns a new ImmutableSet), implemented here using a balance tree.",
+          "status": "stable"
+        },
+        {
+          "name": "immut/vector",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/vector",
+          "description": "An immutable (persistent) vector providing efficient random access, update, and append operations. Similar to Clojure's persistent vector, it uses a wide bra...",
+          "status": "stable"
+        },
+        {
+          "name": "immut/vector_map",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/immut/vector_map",
+          "description": "A persistent map that iterates in **insertion order** — the immutable counterpart of the built-in insertion-ordered `Map`. Updates return a map and never dis...",
+          "status": "stable"
+        },
+        {
+          "name": "lazy",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/lazy",
+          "description": "Package moonbitlang/core/lazy",
+          "status": "stable"
+        },
+        {
+          "name": "lazy_list",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/lazy_list",
+          "description": "A persistent, re-traversable linked list with memoized lazy tails. Use it when you have a pull-based source (`Iter`, generator, recursive definition) that yo...",
+          "status": "stable"
+        },
+        {
+          "name": "list",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/list",
+          "description": "The `List` package provides an immutable linked list data structure with a variety of utility functions for functional programming.",
+          "status": "stable"
+        },
+        {
+          "name": "priority_queue",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/priority_queue",
+          "description": "A priority queue is a data structure capable of maintaining maximum/minimum values at front of the queue, which may have other names in other programming lan...",
+          "status": "stable"
+        },
+        {
+          "name": "queue",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/queue",
+          "description": "Queue is a first in first out (FIFO) data structure, allowing to process their elements in the order they come.",
+          "status": "stable"
+        },
+        {
+          "name": "set",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/set",
+          "description": "This package provides a hash-based set data structure that maintains insertion order. The `Set[K]` type stores unique elements and provides efficient members...",
+          "status": "stable"
+        },
+        {
+          "name": "sorted_map",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/sorted_map",
+          "description": "A mutable map backed by an AVL tree that maintains keys in sorted order.",
+          "status": "stable"
+        },
+        {
+          "name": "sorted_set",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/sorted_set",
+          "description": "A mutable set backed by an AVL tree that maintains elements in sorted order.",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Testing & Debug",
+      "modules": [
+        {
+          "name": "bench",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/bench",
+          "description": "This package provides benchmarking utilities for measuring the performance of MoonBit code. It includes functions for timing code execution, collecting stati...",
+          "status": "stable"
+        },
+        {
+          "name": "coverage",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/coverage",
+          "description": "This package provides code coverage tracking utilities for MoonBit programs. It includes tools for measuring which parts of your code are executed during tes...",
+          "status": "stable"
+        },
+        {
+          "name": "debug",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/debug",
+          "description": "Structural debugging and pretty-printing for MoonBit values. Provides the `Debug` trait, a structural representation type (`Repr`), and utilities for inspect...",
+          "status": "stable"
+        },
+        {
+          "name": "quickcheck",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/quickcheck",
+          "description": "MoonBit QuickCheck package provides property-based testing capabilities by generating random test inputs.",
+          "status": "stable"
+        },
+        {
+          "name": "quickcheck/shrink",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/quickcheck/shrink",
+          "description": "Package moonbitlang/core/quickcheck/shrink",
+          "status": "stable"
+        },
+        {
+          "name": "quickcheck/splitmix",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/quickcheck/splitmix",
+          "description": "This package provides the SplitMix random number generator, which is used internally by the QuickCheck property-based testing framework. SplitMix is a fast, ...",
+          "status": "stable"
+        },
+        {
+          "name": "test",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/test",
+          "description": "This package provides testing utilities and assertion functions for MoonBit programs. It includes functions for comparing values, checking object identity, a...",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Math, Random & SIMD",
+      "modules": [
+        {
+          "name": "bigint",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/bigint",
+          "description": "This package provides arbitrary-precision integer arithmetic through the `BigInt` type. BigInt supports integers whose size is limited by available memory, f...",
+          "status": "stable"
+        },
+        {
+          "name": "math",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/math",
+          "description": "This library provides common mathematical functions for floating-point arithmetic, trigonometry, and general numeric comparisons.",
+          "status": "stable"
+        },
+        {
+          "name": "math/complex",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/math/complex",
+          "description": "Double-precision complex numbers (`Complex`) and elementary mathematical functions following IEEE-754 and C99 Annex G special-value and branch-cut semantics.",
+          "status": "stable"
+        },
+        {
+          "name": "math/correctly_rounded",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/math/correctly_rounded",
+          "description": "Elementary functions that are correctly rounded: each returns the double nearest the exact mathematical value. That result is defined by the mathematics alon...",
+          "status": "stable"
+        },
+        {
+          "name": "random",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/random",
+          "description": "Pseudo-random number generation based on the ChaCha8 stream cipher. Provides unbiased generation of integers, floats, booleans, and big integers, as well as ...",
+          "status": "stable"
+        },
+        {
+          "name": "simd",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/simd",
+          "description": "The `moonbitlang/core/simd` package provides SIMD-style constructors, lane extractors, arithmetic, comparisons, bitwise operations, and memory operations for...",
+          "status": "stable"
+        },
+        {
+          "name": "v128",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/v128",
+          "description": "Package moonbitlang/core/v128",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Core Types",
+      "modules": [
+        {
+          "name": "bool",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/bool",
+          "description": "This package provides utility functions for working with boolean values in MoonBit, primarily focused on type conversions that are useful in systems programm...",
+          "status": "stable"
+        },
+        {
+          "name": "builtin",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/builtin",
+          "description": "This package provides the core built-in types, functions, and utilities that are fundamental to MoonBit programming. It includes basic data structures, itera...",
+          "status": "stable"
+        },
+        {
+          "name": "byte",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/byte",
+          "description": "Constants for the `Byte` type (8-bit unsigned integer).",
+          "status": "stable"
+        },
+        {
+          "name": "char",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/char",
+          "description": "This package provides a set of utilities for working with characters, focusing on character classification and validation.",
+          "status": "stable"
+        },
+        {
+          "name": "cmp",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/cmp",
+          "description": "This package provides utility functions for comparing values and the `Reverse` newtype wrapper for reversing comparison order.",
+          "status": "stable"
+        },
+        {
+          "name": "double",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/double",
+          "description": "This package provides the double-precision floating-point constants (infinity, NaN and the value limits) together with the rounding helpers `floor`, `ceil`, ...",
+          "status": "stable"
+        },
+        {
+          "name": "error",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/error",
+          "description": "This package documents MoonBit's error handling system. `Error::to_string` and the `Show` implementation for `Error` are provided by `builtin`; `ToJson` is p...",
+          "status": "stable"
+        },
+        {
+          "name": "float",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/float",
+          "description": "This package provides operations on 32-bit floating-point numbers (`Float`). It includes basic arithmetic, special-value predicates, `sqrt`, as well as utili...",
+          "status": "stable"
+        },
+        {
+          "name": "int",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/int",
+          "description": "The `moonbitlang/core/int` package provides essential operations on 32-bit integers.",
+          "status": "stable"
+        },
+        {
+          "name": "int16",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/int16",
+          "description": "This package provides a fixed-width 16-bit signed integer type.",
+          "status": "stable"
+        },
+        {
+          "name": "int64",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/int64",
+          "description": "This package provides operations for working with 64-bit signed integers (`Int64`) in MoonBit.",
+          "status": "stable"
+        },
+        {
+          "name": "option",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/option",
+          "description": "The `Option` type is a built-in type in MoonBit that represents an optional value. The type annotation `Option[A]` can also be written as `A?`.",
+          "status": "stable"
+        },
+        {
+          "name": "prelude",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/prelude",
+          "description": "The prelude package re-exports commonly used types, traits, and functions from the standard library so they are available without explicit imports.",
+          "status": "stable"
+        },
+        {
+          "name": "range",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/range",
+          "description": "Package moonbitlang/core/range",
+          "status": "stable"
+        },
+        {
+          "name": "ref",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/ref",
+          "description": "This package provides functionality for working with mutable references, allowing you to create sharable mutable values that can be modified safely.",
+          "status": "stable"
+        },
+        {
+          "name": "result",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/result",
+          "description": "`Result[T,E]` is a type used for handling computation results and errors in an explicit and declarative manner, similar to Rust (`Result<T,E>`) and OCaml (`(...",
+          "status": "stable"
+        },
+        {
+          "name": "strconv",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/strconv",
+          "description": "Package moonbitlang/core/strconv",
+          "status": "stable"
+        },
+        {
+          "name": "tuple",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/tuple",
+          "description": "Tuples are fixed-size collections of elements of different types. Trait implementations for tuples (including `Default`, `Eq`, `Compare`, `Hash`, and `Show`)...",
+          "status": "stable"
+        },
+        {
+          "name": "uint",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/uint",
+          "description": "This package provides functionalities for handling 32-bit unsigned integers in MoonBit. To this end, it includes `UInt`'s value-range constants, its default ...",
+          "status": "stable"
+        },
+        {
+          "name": "uint16",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/uint16",
+          "description": "The `moonbitlang/core/uint16` package provides functionality for working with 16-bit unsigned integers. This package includes constants, operators, and conve...",
+          "status": "stable"
+        },
+        {
+          "name": "uint64",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/uint64",
+          "description": "The `moonbitlang/core/uint64` package provides functionality for working with 64-bit unsigned integers. This package includes constants, operators, and conve...",
+          "status": "stable"
+        },
+        {
+          "name": "unit",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/unit",
+          "description": "The `unit` package provides functionality for working with the singleton type `Unit`, which represents computations that produce side effects but return no m...",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Text, Encoding & Formats",
+      "modules": [
+        {
+          "name": "bytes",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/bytes",
+          "description": "This package provides utilities for working with sequences of bytes, offering both an owned representation (`Bytes`) and a slice representation (`BytesView`)...",
+          "status": "stable"
+        },
+        {
+          "name": "diff",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/diff",
+          "description": "Compute edit scripts between two sequences using the Myers diff algorithm by default, or patience diff when you pass `algorithm=Patience`.",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/ascii",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/ascii",
+          "description": "Encoding and decoding between strings and ASCII byte sequences.",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/base32",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/base32",
+          "description": "Base32 encoding and decoding following RFC 4648 (both Standard and Extended Hex alphabets).",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/base64",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/base64",
+          "description": "Base64 encoding and decoding following RFC 4648.",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/csv",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/csv",
+          "description": "RFC 4180 comma-separated values (CSV) decoder and encoder with lossless round-trip semantics (`decode(encode(records)) == records` for all non-empty records).",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/hex",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/hex",
+          "description": "Package `encoding/hex` implements lowercase hexadecimal encoding and decoding for in-memory byte data.",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/html",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/html",
+          "description": "Package `encoding/html` provides HTML5 text escaping and unescaping (`encode` and `decode`). Its behavior is modeled on Go's `html` package while following W...",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/pem",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/pem",
+          "description": "RFC 7468 PEM (Privacy-Enhanced Mail) block encoding and decoding (supporting standard `-----BEGIN <label>-----` / `-----END <label>-----` blocks with 64-char...",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/percent",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/percent",
+          "description": "Package `encoding/percent` implements RFC 3986 percent-encoding for URI components: the escaping applied to a single path segment, query value or fragment be...",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/utf16",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/utf16",
+          "description": "Encoding and decoding between strings and UTF-16 byte sequences, with configurable byte order and BOM handling.",
+          "status": "stable"
+        },
+        {
+          "name": "encoding/utf8",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/encoding/utf8",
+          "description": "Encoding and decoding between strings and UTF-8 byte sequences.",
+          "status": "stable"
+        },
+        {
+          "name": "json",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/json",
+          "description": "The `json` package provides comprehensive JSON handling capabilities, including parsing, stringifying, and type-safe conversion between JSON and other MoonBi...",
+          "status": "stable"
+        },
+        {
+          "name": "lexbuf",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/lexbuf",
+          "description": "Package moonbitlang/core/lexbuf",
+          "status": "stable"
+        },
+        {
+          "name": "mime",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/mime",
+          "description": "RFC 2045, RFC 2231, and RFC 2616 media type parsing and formatting, following Go's `mime.ParseMediaType` and `mime.FormatMediaType` semantics.",
+          "status": "stable"
+        },
+        {
+          "name": "string",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/string",
+          "description": "This package provides comprehensive string manipulation utilities for MoonBit, including string creation, conversion, searching, and Unicode handling.",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Compression",
+      "modules": [
+        {
+          "name": "compress/flate",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/compress/flate",
+          "description": "Pure-MoonBit **DEFLATE** (RFC 1951) — a runtime-agnostic, suspendable, io-free compression engine in `moonbitlang/core/compress/flate`. The sibling `compress...",
+          "status": "stable"
+        },
+        {
+          "name": "compress/flate/inspect_test",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/compress/flate/inspect_test",
+          "description": "`moonbitlang/core/compress/flate/inspect_test` is a test-only package for the public compression APIs. Its `_test.mbt` files exercise `compress/flate` and co...",
+          "status": "stable"
+        },
+        {
+          "name": "compress/gzip",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/compress/gzip",
+          "description": "Package moonbitlang/core/compress/gzip",
+          "status": "stable"
+        },
+        {
+          "name": "compress/zlib",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/compress/zlib",
+          "description": "Package moonbitlang/core/compress/zlib",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Cryptography & Hashing",
+      "modules": [
+        {
+          "name": "crypto",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto",
+          "description": "Shared cryptographic types for the `moonbitlang/core/crypto/*` package family.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/aes",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/aes",
+          "description": "AES-128, AES-192, and AES-256 (FIPS 197) with authenticated encryption (`Gcm`, NIST SP 800-38D), stream encryption (`Ctr`, NIST SP 800-38A), and low-level 16...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/ecdh",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/ecdh",
+          "description": "Elliptic Curve Diffie-Hellman (ECDH) key exchange, currently supporting X25519 over Curve25519 as defined in [RFC 7748](https://datatracker.ietf.org/doc/html...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/ed25519",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/ed25519",
+          "description": "RFC 8032 deterministic Ed25519 digital signatures over Edwards25519.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/hkdf",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/hkdf",
+          "description": "HMAC-based Extract-and-Expand Key Derivation Function (HKDF) as defined in [RFC 5869](https://datatracker.ietf.org/doc/html/rfc5869), supporting SHA-1, SHA-2...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/hmac",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/hmac",
+          "description": "Keyed-Hash Message Authentication Code (HMAC) as defined in RFC 2104 and FIPS 198-1, supporting SHA-1, SHA-256, SHA-384, and SHA-512. It depends only on Moon...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/md5",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/md5",
+          "description": "The MD5 hash algorithm as defined in RFC 1321. It depends only on MoonBit core.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/pbkdf2",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/pbkdf2",
+          "description": "Password-Based Key Derivation Function 2 (PBKDF2) as defined in RFC 8018 (PKCS #5 v2.1), using HMAC with SHA-1, SHA-256, SHA-384, or SHA-512 as the pseudoran...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/sha1",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/sha1",
+          "description": "SHA-1 hash function as defined in RFC 3174 and FIPS 180-4. It depends only on MoonBit core.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/sha256",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/sha256",
+          "description": "Cryptographic SHA-256 and SHA-224 hash functions as defined in FIPS 180-4. It depends only on MoonBit core.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/sha3",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/sha3",
+          "description": "Cryptographic SHA-3 hash functions (`SHA3-224`, `SHA3-256`, `SHA3-384`, `SHA3-512`) and SHAKE extendable-output functions (`SHAKE128`, `SHAKE256`) as defined...",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/sha512",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/sha512",
+          "description": "Cryptographic SHA-512 and SHA-384 hash functions as defined in FIPS 180-4. It depends only on MoonBit core.",
+          "status": "stable"
+        },
+        {
+          "name": "crypto/subtle",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/crypto/subtle",
+          "description": "Constant-time primitives for cryptographic code, modeled after Go's `crypto/subtle`. Each comparison predicate returns `1` for true and `0` for false so call...",
+          "status": "stable"
+        },
+        {
+          "name": "hash/adler32",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hash/adler32",
+          "description": "Adler-32 checksums for byte streams and complete byte views. zlib uses this package, so a caller can verify those checksums with the same implementation. It ...",
+          "status": "stable"
+        },
+        {
+          "name": "hash/crc32",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hash/crc32",
+          "description": "CRC-32 checksums for byte streams and complete byte views. gzip and ZIP use this package, so a caller can verify those checksums with the same implementation...",
+          "status": "stable"
+        },
+        {
+          "name": "hash/crc64",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hash/crc64",
+          "description": "CRC-64 checksums for byte streams and complete byte views using reflected 64-bit polynomials with initial state `0xFFFFFFFFFFFFFFFF` and final XOR `0xFFFFFFF...",
+          "status": "stable"
+        },
+        {
+          "name": "hash/fnv",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hash/fnv",
+          "description": "Non-cryptographic 32- and 64-bit FNV-1a hash functions created by Glenn Fowler, Landon Curt Noll, and Phong Vo. It depends only on MoonBit core.",
+          "status": "stable"
+        },
+        {
+          "name": "hash/maphash",
+          "url": "https://mooncakes.io/docs/moonbitlang/core/hash/maphash",
+          "description": "Fast, non-cryptographic, seeded 64-bit hash functions for byte sequences and strings, intended for implementing hash tables and other data structures that ne...",
+          "status": "stable"
+        }
+      ]
+    }
+  ]
+}

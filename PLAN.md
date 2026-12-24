@@ -1,6 +1,6 @@
 # standard-libraries-now
 
-Node.js / Python / Rust / Go / Tauri の標準ライブラリ一覧を日次クロールし、静的サイトとして公開するツール。
+Node.js / Python / Rust / Go / Tauri / MoonBit / Blood の標準ライブラリ一覧を日次クロールし、静的サイトとして公開するツール。
 
 ---
 
@@ -8,7 +8,7 @@ Node.js / Python / Rust / Go / Tauri の標準ライブラリ一覧を日次ク�
 
 - GitHub Pages で公開
 - 日次（JST 午前5時）で WEB 巡回して最新情報を取得
-- 対象言語: Node.js, Python, Rust, Go, Tauri
+- 対象言語: Node.js, Python, Rust, Go, Tauri, MoonBit, Blood
 - デザイン: Neo Brutalism 基調
 
 ---
@@ -46,7 +46,9 @@ Node.js / Python / Rust / Go / Tauri の標準ライブラリ一覧を日次ク�
                   │  ├── python/            │
                   │  ├── rust/              │
                   │  ├── go/                │
-                  │  └── tauri/             │
+                  │  ├── tauri/             │
+                  │  ├── moonbit/           │
+                  │  └── blood/             │
                   └──────┬──────────────────┘
                          │ JSON出力
                          ▼
@@ -56,7 +58,9 @@ Node.js / Python / Rust / Go / Tauri の標準ライブラリ一覧を日次ク�
                   │  ├── python.json        │
                   │  ├── rust.json          │
                   │  ├── go.json            │
-                  │  └── tauri.json         │
+                  │  ├── tauri.json         │
+                  │  ├── moonbit.json       │
+                  │  └── blood.json         │
                   └──────┬──────────────────┘
                          │ Astroがビルド時に読み込み
                          ▼
@@ -84,6 +88,8 @@ Node.js / Python / Rust / Go / Tauri の標準ライブラリ一覧を日次ク�
 | Rust     | `https://doc.rust-lang.org/std/`                     |
 | Go       | `go list std` コマンド出力                           |
 | Tauri    | `@tauri-apps/api` npm パッケージ                     |
+| MoonBit  | mooncakes.io の `module_index.json`（`moonbitlang/core`） |
+| Blood    | `anomalyco/blood` の `std/` ディレクトリ（GitHub API） |
 
 各JSONのスキーマ（共通）:
 ```json
@@ -133,14 +139,18 @@ standard-libraries-now/
 │   │   ├── python/
 │   │   ├── rust/
 │   │   ├── go/
-│   │   └── tauri/
+│   │   ├── tauri/
+│   │   ├── moonbit/
+│   │   └── blood/
 │   └── package.json
 ├── data/                    # クロール結果のJSON（Git管理）
 │   ├── nodejs.json
 │   ├── python.json
 │   ├── rust.json
 │   ├── go.json
-│   └── tauri.json
+│   ├── tauri.json
+│   ├── moonbit.json
+│   └── blood.json
 ├── .github/workflows/
 │   └── crawl-and-deploy.yml
 ├── PLAN.md
@@ -194,6 +204,7 @@ standard-libraries-now/
 | 6     | GitHub Actions cron デプロイ設定                      |
 | 7     | Rust / Go / Tauri クローラー追加（計670 modules）     |
 | 8     | シングルページUIにリファクタリング（`<details>` ネスト）|
+| 9     | MoonBit / Blood クローラー追加（計863 modules）      |
 
 ---
 
