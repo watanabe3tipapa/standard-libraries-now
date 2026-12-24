@@ -15,6 +15,7 @@ Live site: https://watanabe3tipapa.github.io/standard-libraries-now/
 
 - About
 - Features
+- Supported languages
 - Live preview
 - Repository structure
 - Installation
@@ -31,9 +32,24 @@ standard-libraries-now provides a consolidated, daily-refreshed listing of stand
 ## Features
 
 - Daily crawling — GitHub Actions runs at 5:00 JST and refreshes the library data automatically
-- Contains entries for 9 languages (Node.js / Python / Rust / Go / Tauri / MoonBit / Blood / PHP / Ruby) and around 1000 modules
+- Contains entries for 9 languages (Node.js / Python / Rust / Go / Tauri / MoonBit / Blood / PHP / Ruby) and 998 modules (as of 2026-12-24)
 - Single-page drill-down UI — expand language → category → module, implemented using native HTML `<details>` / `<summary>` (no JavaScript)
 - Neo Brutalism design — flat cards, thick black borders, and neon accents
+
+## Supported languages
+
+| Language | Modules | Version (2026-12-24) | Data source |
+| --- | ---: | --- | --- |
+| Blood | 66 | 0.0.21 | `anomalyco/blood` `std/` directory (GitHub API) |
+| Go | 248 | 1.26.2 | `go list std` |
+| MoonBit | 122 | 0.1.20261223 | mooncakes.io `module_index.json` (`moonbitlang/core`) |
+| Node.js | 58 | 26.15.1 | <https://nodejs.org/api/> |
+| PHP | 82 | 8.6.1 | php.net manual, extension membership list |
+| Python | 316 | 3.15.3 | <https://docs.python.org/3/py-modindex.html> |
+| Ruby | 53 | 4.0.10 | <https://docs.ruby-lang.org/en/> standard library list |
+| Rust | 42 | 1.100.1 | <https://doc.rust-lang.org/std/> |
+| Tauri | 11 | 2.13.0 | `@tauri-apps/api` npm package |
+| **Total** | **998** | | |
 
 ## Live preview
 
@@ -45,10 +61,11 @@ Visit the live site: https://watanabe3tipapa.github.io/standard-libraries-now/
 
 The repository includes the following top-level items (selection):
 
-- assets/ — images and static assets used by the site
-- crawler/ — code and dependencies used to crawl and collect library data
-- site/ — static site source and build files
-- data/ — generated data used by the site
+- assets/ — banner and screenshot images used by the READMEs
+- crawler/ — per-language crawlers under `src/<language>/` (nodejs, python, rust, go, tauri, moonbit, blood, php, ruby)
+- site/ — Astro static site source (single-page UI in `src/pages/index.astro`)
+- data/ — generated JSON, one file per language (`nodejs.json`, `python.json`, …)
+- .github/workflows/crawl-and-deploy.yml — daily crawl → commit data → build → GitHub Pages deploy
 - package.json — project scripts (see Installation / Usage)
 
 ## Installation
@@ -97,9 +114,9 @@ Contributions are welcome. A suggested flow:
 
 ## Development & maintenance
 
-- The repository is not archived.
-- The site data is updated automatically on a daily schedule (GitHub Actions run at 5:00 JST as noted in project documentation).
-- The project publishes a static site; deployment status is visible via the repository deployment badge.
+- Every day at 5:00 JST, GitHub Actions runs all crawlers (`npm run crawl:all` in `crawler/`), commits any `data/*.json` changes as `chore: update library data`, rebuilds the Astro site, and deploys it to GitHub Pages. The workflow can also be triggered manually (`workflow_dispatch`).
+- Crawlers fail loudly on unexpected upstream changes (missing sections, empty results) and never overwrite the previous JSON with an empty result.
+- Background and design decisions are recorded in [PLAN.md](PLAN.md) and [DEV-MEMO.md](DEV-MEMO.md); deployment status is visible via the repository deployment badge above.
 
 ## License
 
