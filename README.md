@@ -7,7 +7,7 @@
 
 # standard-libraries-now
 
-A daily-updated index of standard libraries for Node.js, Python, Rust, Go, Tauri, MoonBit, and Blood. The data is crawled automatically every morning and published as a static site.
+A daily-updated index of standard libraries for Node.js, Python, Rust, Go, Tauri, MoonBit, Blood, PHP, and Ruby. The data is crawled automatically every morning and published as a static site.
 
 Live site: https://watanabe3tipapa.github.io/standard-libraries-now/
 
@@ -31,7 +31,7 @@ standard-libraries-now provides a consolidated, daily-refreshed listing of stand
 ## Features
 
 - Daily crawling — GitHub Actions runs at 5:00 JST and refreshes the library data automatically
-- Contains entries for 7 languages (Node.js / Python / Rust / Go / Tauri / MoonBit / Blood) and around 860 modules
+- Contains entries for 9 languages (Node.js / Python / Rust / Go / Tauri / MoonBit / Blood / PHP / Ruby) and around 1000 modules
 - Single-page drill-down UI — expand language → category → module, implemented using native HTML `<details>` / `<summary>` (no JavaScript)
 - Neo Brutalism design — flat cards, thick black borders, and neon accents
 

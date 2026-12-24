@@ -1,0 +1,515 @@
+{
+  "language": "php",
+  "label": "PHP",
+  "version": "8.6.1",
+  "updatedAt": "2026-12-24T00:53:38.583Z",
+  "categories": [
+    {
+      "name": "Core Extensions",
+      "modules": [
+        {
+          "name": "Arrays",
+          "url": "https://www.php.net/manual/en/book.array.php",
+          "description": "These functions allow you to interact with and manipulate arrays in various ways. Arrays are essential for storing, managing, and operating on sets of variab...",
+          "status": "stable"
+        },
+        {
+          "name": "Classes/Objects",
+          "url": "https://www.php.net/manual/en/book.classobj.php",
+          "description": "These functions allow you to obtain information about classes and instance objects. You can obtain the name of the class to which an object belongs, as well ...",
+          "status": "stable"
+        },
+        {
+          "name": "Date/Time",
+          "url": "https://www.php.net/manual/en/book.datetime.php",
+          "description": "The DateTimeImmutable and related classes allow you represent date/time information. The objects can be created by passing in a string presentation of date/t...",
+          "status": "stable"
+        },
+        {
+          "name": "Directories",
+          "url": "https://www.php.net/manual/en/book.dir.php",
+          "description": "PHP is developed and maintained by a global community of contributors. The PHP Foundation helps fund this work. If PHP is part of your business or projects, ...",
+          "status": "stable"
+        },
+        {
+          "name": "Error Handling",
+          "url": "https://www.php.net/manual/en/book.errorfunc.php",
+          "description": "These are functions dealing with error handling and logging. They allow you to define your own error handling rules, as well as modify the way the errors can...",
+          "status": "stable"
+        },
+        {
+          "name": "Program execution",
+          "url": "https://www.php.net/manual/en/book.exec.php",
+          "description": "Those functions provide means to execute commands on the system itself, and means to secure such commands.",
+          "status": "stable"
+        },
+        {
+          "name": "Filesystem",
+          "url": "https://www.php.net/manual/en/book.filesystem.php",
+          "description": "No external libraries are needed to build this extension, but if you want PHP to support LFS (large files) on Linux, then you need to have a recent glibc and...",
+          "status": "stable"
+        },
+        {
+          "name": "FastCGI Process Manager",
+          "url": "https://www.php.net/manual/en/book.fpm.php",
+          "description": "FPM (FastCGI Process Manager) is a primary PHP FastCGI implementation containing some features (mostly) useful for heavy-loaded sites.",
+          "status": "stable"
+        },
+        {
+          "name": "Function Handling",
+          "url": "https://www.php.net/manual/en/book.funchand.php",
+          "description": "These functions all handle various operations involved in working with functions.",
+          "status": "stable"
+        },
+        {
+          "name": "Hash",
+          "url": "https://www.php.net/manual/en/book.hash.php",
+          "description": "This extension provides functions that can be used for direct or incremental processing of arbitrary length messages using a variety of hashing algorithms, i...",
+          "status": "stable"
+        },
+        {
+          "name": "PHP Options/Info",
+          "url": "https://www.php.net/manual/en/book.info.php",
+          "description": "This functions enable you to get a lot of information about PHP itself, e.g. runtime configuration, loaded extensions, version and much more. You'll also fin...",
+          "status": "stable"
+        },
+        {
+          "name": "IO",
+          "url": "https://www.php.net/manual/en/book.io.php",
+          "description": "The classes of the Io namespace provide a polling API: a way to wait until one of many streams is ready for reading or writing, using the polling mechanism o...",
+          "status": "stable"
+        },
+        {
+          "name": "JSON",
+          "url": "https://www.php.net/manual/en/book.json.php",
+          "description": "This extension implements the » JavaScript Object Notation (JSON) data-interchange format. PHP comes with a parser that is specifically written for PHP and l...",
+          "status": "stable"
+        },
+        {
+          "name": "Mail",
+          "url": "https://www.php.net/manual/en/book.mail.php",
+          "description": "The mail() function allows you to send mail.",
+          "status": "stable"
+        },
+        {
+          "name": "Math",
+          "url": "https://www.php.net/manual/en/book.math.php",
+          "description": "These math functions will only handle values within the range of the int and float types. To handle larger numbers, take a look at the arbitrary precision ma...",
+          "status": "stable"
+        },
+        {
+          "name": "Misc.",
+          "url": "https://www.php.net/manual/en/book.misc.php",
+          "description": "These functions were placed here because none of the other categories seemed to fit.",
+          "status": "stable"
+        },
+        {
+          "name": "Network",
+          "url": "https://www.php.net/manual/en/book.network.php",
+          "description": "Provides various networking functions.",
+          "status": "stable"
+        },
+        {
+          "name": "OPcache",
+          "url": "https://www.php.net/manual/en/book.opcache.php",
+          "description": "OPcache improves PHP performance by storing precompiled script bytecode in shared memory, thereby removing the need for PHP to load and parse scripts on each...",
+          "status": "stable"
+        },
+        {
+          "name": "Output Control",
+          "url": "https://www.php.net/manual/en/book.outcontrol.php",
+          "description": "The Output Control functions allow you to control when output is sent from the script. This can be useful in several different situations, especially if you ...",
+          "status": "stable"
+        },
+        {
+          "name": "Password Hashing",
+          "url": "https://www.php.net/manual/en/book.password.php",
+          "description": "The password hashing API provides an easy to use wrapper around crypt() and some other password hashing algorithms, to make it easy to create and manage pass...",
+          "status": "stable"
+        },
+        {
+          "name": "PCRE",
+          "url": "https://www.php.net/manual/en/book.pcre.php",
+          "description": "This extension integrates regular expression pattern matching support into PHP. It is based on the free and open-source » PCRE2 library. This library impleme...",
+          "status": "stable"
+        },
+        {
+          "name": "Random",
+          "url": "https://www.php.net/manual/en/book.random.php",
+          "description": "PHP is developed and maintained by a global community of contributors. The PHP Foundation helps fund this work. If PHP is part of your business or projects, ...",
+          "status": "stable"
+        },
+        {
+          "name": "Reflection",
+          "url": "https://www.php.net/manual/en/book.reflection.php",
+          "description": "PHP comes with a complete reflection API that adds the ability to introspect classes, interfaces, functions, methods and extensions. Additionally, the reflec...",
+          "status": "stable"
+        },
+        {
+          "name": "SPL",
+          "url": "https://www.php.net/manual/en/book.spl.php",
+          "description": "The Standard PHP Library (SPL) extension defines interfaces and classes that are meant to solve common problems.",
+          "status": "stable"
+        },
+        {
+          "name": "Streams",
+          "url": "https://www.php.net/manual/en/book.stream.php",
+          "description": "Streams are the way of generalizing file, network, data compression, and other operations which share a common set of functions and uses. In its simplest def...",
+          "status": "stable"
+        },
+        {
+          "name": "Strings",
+          "url": "https://www.php.net/manual/en/book.strings.php",
+          "description": "These functions all manipulate strings in various ways. Some more specialized sections can be found in the regular expression and URL handling sections.",
+          "status": "stable"
+        },
+        {
+          "name": "URI",
+          "url": "https://www.php.net/manual/en/book.uri.php",
+          "description": "This chapter describes the functions that allow you to work with Uniform Resource Identifiers (URIs). A URI is a string of characters used to identify a reso...",
+          "status": "stable"
+        },
+        {
+          "name": "URLs",
+          "url": "https://www.php.net/manual/en/book.url.php",
+          "description": "Dealing with URL strings: encoding, decoding and parsing.",
+          "status": "stable"
+        },
+        {
+          "name": "Variable handling",
+          "url": "https://www.php.net/manual/en/book.var.php",
+          "description": "For information on how variables behave, see the Variables entry in the Language Reference section of the manual.",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Bundled Extensions",
+      "modules": [
+        {
+          "name": "Apache",
+          "url": "https://www.php.net/manual/en/book.apache.php",
+          "description": "These functions are available when running PHP as an Apache module. Some functions may be available when running under other web server APIs. Check individua...",
+          "status": "stable"
+        },
+        {
+          "name": "BC Math",
+          "url": "https://www.php.net/manual/en/book.bc.php",
+          "description": "For arbitrary precision mathematics PHP offers BCMath which supports numbers of any size and precision up to 2147483647 (or 0x7FFFFFFF) decimal digits, if th...",
+          "status": "stable"
+        },
+        {
+          "name": "Calendar",
+          "url": "https://www.php.net/manual/en/book.calendar.php",
+          "description": "The calendar extension presents a series of functions to simplify converting between different calendar formats. The intermediary or standard it is based on ...",
+          "status": "stable"
+        },
+        {
+          "name": "COM",
+          "url": "https://www.php.net/manual/en/book.com.php",
+          "description": "COM is an acronym for Component Object Model; it is an object orientated layer (and associated services) on top of DCE RPC (an open standard) and defines a c...",
+          "status": "stable"
+        },
+        {
+          "name": "Ctype",
+          "url": "https://www.php.net/manual/en/book.ctype.php",
+          "description": "The functions provided by this extension check whether a character or string falls into a certain character class according to the current locale (see also s...",
+          "status": "stable"
+        },
+        {
+          "name": "DBA",
+          "url": "https://www.php.net/manual/en/book.dba.php",
+          "description": "These functions build the foundation for accessing Berkeley DB style databases.",
+          "status": "stable"
+        },
+        {
+          "name": "Exif",
+          "url": "https://www.php.net/manual/en/book.exif.php",
+          "description": "With the exif extension you are able to work with image meta data. For example, you may use exif functions to read meta data of pictures taken from digital c...",
+          "status": "stable"
+        },
+        {
+          "name": "FFI",
+          "url": "https://www.php.net/manual/en/book.ffi.php",
+          "description": "This extension allows the loading of shared libraries (.DLL or .so), calling of C functions and accessing of C data structures in pure PHP, without having to...",
+          "status": "stable"
+        },
+        {
+          "name": "Fileinfo",
+          "url": "https://www.php.net/manual/en/book.fileinfo.php",
+          "description": "The functions in this module try to guess the content type and encoding of a file by looking for certain magic byte sequences at specific positions within th...",
+          "status": "stable"
+        },
+        {
+          "name": "Filter",
+          "url": "https://www.php.net/manual/en/book.filter.php",
+          "description": "This extension provides filters which can be used to validate or sanitize data. This is especially useful when the data source contains unknown (or foreign) ...",
+          "status": "stable"
+        },
+        {
+          "name": "FTP",
+          "url": "https://www.php.net/manual/en/book.ftp.php",
+          "description": "The functions in this extension implement client access to files servers speaking the File Transfer Protocol (FTP) as defined in » https://datatracker.ietf.o...",
+          "status": "stable"
+        },
+        {
+          "name": "iconv",
+          "url": "https://www.php.net/manual/en/book.iconv.php",
+          "description": "This module contains an interface to iconv character set conversion facility. With this module, you can turn a string represented by a local character set in...",
+          "status": "stable"
+        },
+        {
+          "name": "GD",
+          "url": "https://www.php.net/manual/en/book.image.php",
+          "description": "PHP is not limited to creating just HTML output. It can also be used to create and manipulate image files in a variety of different image formats, including ...",
+          "status": "stable"
+        },
+        {
+          "name": "intl",
+          "url": "https://www.php.net/manual/en/book.intl.php",
+          "description": "Internationalization extension (further is referred as Intl) is a wrapper for » ICU library, enabling PHP programmers to perform various locale-aware operati...",
+          "status": "stable"
+        },
+        {
+          "name": "LiteSpeed",
+          "url": "https://www.php.net/manual/en/book.litespeed.php",
+          "description": "An optimized Server API for running PHP with the LiteSpeed web server.",
+          "status": "stable"
+        },
+        {
+          "name": "Multibyte String",
+          "url": "https://www.php.net/manual/en/book.mbstring.php",
+          "description": "While there are many languages in which every necessary character can be represented by a one-to-one mapping to an 8-bit value, there are also several langua...",
+          "status": "stable"
+        },
+        {
+          "name": "Mhash",
+          "url": "https://www.php.net/manual/en/book.mhash.php",
+          "description": "These functions are intended to work with » mhash. Mhash can be used to create checksums, message digests, message authentication codes, and more.",
+          "status": "stable"
+        },
+        {
+          "name": "PCNTL",
+          "url": "https://www.php.net/manual/en/book.pcntl.php",
+          "description": "Process Control support in PHP implements the Unix style of process creation, program execution, signal handling and process termination. Process Control sho...",
+          "status": "stable"
+        },
+        {
+          "name": "PDO",
+          "url": "https://www.php.net/manual/en/book.pdo.php",
+          "description": "The PHP Data Objects (PDO) extension defines a lightweight, consistent interface for accessing databases in PHP. Each database driver that implements the PDO...",
+          "status": "stable"
+        },
+        {
+          "name": "Phar",
+          "url": "https://www.php.net/manual/en/book.phar.php",
+          "description": "The phar extension provides a way to put entire PHP applications into a single file called a \"phar\" (PHP Archive) for easy distribution and installation. In ...",
+          "status": "stable"
+        },
+        {
+          "name": "phpdbg",
+          "url": "https://www.php.net/manual/en/book.phpdbg.php",
+          "description": "Implemented as a SAPI module, phpdbg can exert complete control over the environment without impacting the functionality or performance of your code.",
+          "status": "stable"
+        },
+        {
+          "name": "POSIX",
+          "url": "https://www.php.net/manual/en/book.posix.php",
+          "description": "This module contains an interface to those functions defined in the IEEE 1003.1 (POSIX.1) standards document which are not accessible through other means.",
+          "status": "stable"
+        },
+        {
+          "name": "Semaphore",
+          "url": "https://www.php.net/manual/en/book.sem.php",
+          "description": "These modules provide wrappers for the System V IPC family of functions. It includes semaphores, shared memory and inter-process messaging (IPC).",
+          "status": "stable"
+        },
+        {
+          "name": "Sessions",
+          "url": "https://www.php.net/manual/en/book.session.php",
+          "description": "Session support in PHP consists of a way to preserve certain data across subsequent accesses.",
+          "status": "stable"
+        },
+        {
+          "name": "Shared Memory",
+          "url": "https://www.php.net/manual/en/book.shmop.php",
+          "description": "Shmop is an easy to use set of functions that allows PHP to read, write, create and delete Unix shared memory segments.",
+          "status": "stable"
+        },
+        {
+          "name": "Sockets",
+          "url": "https://www.php.net/manual/en/book.sockets.php",
+          "description": "The socket extension implements a low-level interface to the socket communication functions based on the popular BSD sockets, providing the possibility to ac...",
+          "status": "stable"
+        },
+        {
+          "name": "SQLite3",
+          "url": "https://www.php.net/manual/en/book.sqlite3.php",
+          "description": "Support for SQLite version 3 databases.",
+          "status": "stable"
+        },
+        {
+          "name": "Tokenizer",
+          "url": "https://www.php.net/manual/en/book.tokenizer.php",
+          "description": "The tokenizer functions provide an interface to the PHP tokenizer embedded in the Zend Engine. Using these functions you may write your own PHP source analyz...",
+          "status": "stable"
+        },
+        {
+          "name": "Zlib",
+          "url": "https://www.php.net/manual/en/book.zlib.php",
+          "description": "This module enables you to transparently read and write gzip (.gz) compressed files, through versions of most of the filesystem functions which work with gzi...",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "External Extensions",
+      "modules": [
+        {
+          "name": "Bzip2",
+          "url": "https://www.php.net/manual/en/book.bzip2.php",
+          "description": "The bzip2 functions are used to transparently read and write bzip2 (.bz2) compressed files.",
+          "status": "stable"
+        },
+        {
+          "name": "cURL",
+          "url": "https://www.php.net/manual/en/book.curl.php",
+          "description": "PHP supports libcurl, a library created by Daniel Stenberg, that allows you to connect and communicate to many different types of servers with many different...",
+          "status": "stable"
+        },
+        {
+          "name": "DOM",
+          "url": "https://www.php.net/manual/en/book.dom.php",
+          "description": "The DOM extension allows operations on XML and HTML documents through the DOM API with PHP.",
+          "status": "stable"
+        },
+        {
+          "name": "Enchant",
+          "url": "https://www.php.net/manual/en/book.enchant.php",
+          "description": "Enchant is the PHP binding for the » Enchant library. Enchant steps in to provide uniformity and conformity on top of all spelling libraries, and implement c...",
+          "status": "stable"
+        },
+        {
+          "name": "Gettext",
+          "url": "https://www.php.net/manual/en/book.gettext.php",
+          "description": "The gettext functions implement an NLS (Native Language Support) API which can be used to internationalize your PHP applications. Please see the gettext docu...",
+          "status": "stable"
+        },
+        {
+          "name": "GMP",
+          "url": "https://www.php.net/manual/en/book.gmp.php",
+          "description": "These functions allow for arbitrary-length integers to be worked with using the GNU MP library.",
+          "status": "stable"
+        },
+        {
+          "name": "LDAP",
+          "url": "https://www.php.net/manual/en/book.ldap.php",
+          "description": "LDAP is the Lightweight Directory Access Protocol, and is a protocol used to access \"Directory Servers\". The Directory is a special kind of database that hol...",
+          "status": "stable"
+        },
+        {
+          "name": "libxml",
+          "url": "https://www.php.net/manual/en/book.libxml.php",
+          "description": "These functions/constants are available as of PHP 5.1.0, and the following core extensions rely on this libxml extension: DOM, libxml, SimpleXML, SOAP, » WDD...",
+          "status": "stable"
+        },
+        {
+          "name": "MySQLi",
+          "url": "https://www.php.net/manual/en/book.mysqli.php",
+          "description": "The mysqli extension allows you to access the functionality provided by MySQL 4.1 and above. More information about the MySQL Database server can be found at...",
+          "status": "stable"
+        },
+        {
+          "name": "Mysqlnd",
+          "url": "https://www.php.net/manual/en/book.mysqlnd.php",
+          "description": "MySQL Native Driver is a replacement for the MySQL Client Library (libmysqlclient). MySQL Native Driver is part of the official PHP sources as of PHP 5.3.0.",
+          "status": "stable"
+        },
+        {
+          "name": "OpenSSL",
+          "url": "https://www.php.net/manual/en/book.openssl.php",
+          "description": "This extension binds functions of » OpenSSL library for symmetric and asymmetric encryption and decryption, PBKDF2, PKCS7, PKCS12, X509 and other crypto oper...",
+          "status": "stable"
+        },
+        {
+          "name": "PostgreSQL",
+          "url": "https://www.php.net/manual/en/book.pgsql.php",
+          "description": "PostgreSQL database is an open source product and available without cost. Postgres, developed originally in the UC Berkeley Computer Science Department, pion...",
+          "status": "stable"
+        },
+        {
+          "name": "Readline",
+          "url": "https://www.php.net/manual/en/book.readline.php",
+          "description": "The readline functions implement an interface to the GNU Readline library. These are functions that provide editable command lines. An example being the way ...",
+          "status": "stable"
+        },
+        {
+          "name": "SimpleXML",
+          "url": "https://www.php.net/manual/en/book.simplexml.php",
+          "description": "The SimpleXML extension provides a very simple and easily usable toolset to convert XML to an object that can be processed with normal property selectors and...",
+          "status": "stable"
+        },
+        {
+          "name": "SNMP",
+          "url": "https://www.php.net/manual/en/book.snmp.php",
+          "description": "The SNMP extension provides a very simple and easily usable toolset for managing remote devices via the Simple Network Management Protocol.",
+          "status": "stable"
+        },
+        {
+          "name": "SOAP",
+          "url": "https://www.php.net/manual/en/book.soap.php",
+          "description": "The SOAP extension can be used to write SOAP Servers and Clients. It supports subsets of » SOAP 1.1, » SOAP 1.2 and » WSDL 1.1 specifications.",
+          "status": "stable"
+        },
+        {
+          "name": "Sodium",
+          "url": "https://www.php.net/manual/en/book.sodium.php",
+          "description": "Sodium is a modern, easy-to-use software library for encryption, decryption, signatures, password hashing and more. Its goal is to provide all of the core op...",
+          "status": "stable"
+        },
+        {
+          "name": "Tidy",
+          "url": "https://www.php.net/manual/en/book.tidy.php",
+          "description": "Tidy is a binding for the Tidy HTML clean and repair utility which allows you to not only clean and otherwise manipulate HTML, XHTML, and XML documents, but ...",
+          "status": "stable"
+        },
+        {
+          "name": "ODBC",
+          "url": "https://www.php.net/manual/en/book.uodbc.php",
+          "description": "The ODBC extension allows using ODBC database drivers from PHP, using the same functions in PHP for any driver.",
+          "status": "stable"
+        },
+        {
+          "name": "XML Parser",
+          "url": "https://www.php.net/manual/en/book.xml.php",
+          "description": "XML (eXtensible Markup Language) is a data format for structured document interchange on the Web. It is a standard defined by The World Wide Web consortium (...",
+          "status": "stable"
+        },
+        {
+          "name": "XMLReader",
+          "url": "https://www.php.net/manual/en/book.xmlreader.php",
+          "description": "The XMLReader extension is an XML Pull parser. The reader acts as a cursor going forward on the document stream and stopping at each node on the way.",
+          "status": "stable"
+        },
+        {
+          "name": "XMLWriter",
+          "url": "https://www.php.net/manual/en/book.xmlwriter.php",
+          "description": "This is the XMLWriter extension. It wraps the libxml xmlWriter API.",
+          "status": "stable"
+        },
+        {
+          "name": "XSL",
+          "url": "https://www.php.net/manual/en/book.xsl.php",
+          "description": "The XSL extension implements the XSL standard, performing » XSLT transformations using the » libxslt library",
+          "status": "stable"
+        },
+        {
+          "name": "Zip",
+          "url": "https://www.php.net/manual/en/book.zip.php",
+          "description": "This extension enables you to transparently read or write ZIP compressed archives and the files inside them.",
+          "status": "stable"
+        }
+      ]
+    }
+  ]
+}

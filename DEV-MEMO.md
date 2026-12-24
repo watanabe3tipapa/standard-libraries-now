@@ -96,6 +96,17 @@
 - 全7言語・計863モジュール。`crawl:moonbit` / `crawl:blood` スクリプトと `crawl:all` に組み込み済み
 - GitHub API のレート制限対策として、Actions のクロールステップに `GH_TOKEN` を渡すようにした（未設定時は未認証で動作）
 
+## Phase 10: PHP / Ruby クローラー追加 ✅
+
+| 言語 | モジュール数 | カテゴリ数 | バージョン | データソース                                      |
+|------|-------------|-----------|-----------|---------------------------------------------------|
+| PHP  | 82          | 3         | 8.6.1     | php.net Manual `extensions.membership.php`        |
+| Ruby | 53          | 4         | 4.0.10    | `docs.ruby-lang.org` 標準ライブラリ一覧            |
+
+- PHP: 公式のMembership分類（Core / Bundled / External Extensions）のみ採用し、PECLは除外。説明文は各拡張のマニュアル冒頭段落、バージョンは downloads.php の最新版
+- Ruby: 公式一覧の「Ruby Standard Library」と「Default gems」セクションのみ採用し、Bundled gemsは除外（デフォルトでインストールされないため）。カテゴリは公式セクション名（Libraries / Extensions の組合わせ）をそのまま使用。バージョンは docs の最新版ディレクトリ＋ downloads のパッチ版
+- 全9言語・計998モジュール。`crawl:php` / `crawl:ruby` スクリプトと `crawl:all` に組み込み済み
+
 ## 本番URL
 
 <https://watanabe3tipapa.github.io/standard-libraries-now/>

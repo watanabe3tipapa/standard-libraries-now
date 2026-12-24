@@ -10,7 +10,9 @@
     "crawl:tauri": "node src/tauri/index.js",
     "crawl:moonbit": "node src/moonbit/index.js",
     "crawl:blood": "node src/blood/index.js",
-    "crawl:all": "node src/nodejs/index.js && node src/python/index.js && node src/rust/index.js && node src/go/index.js && node src/tauri/index.js && node src/moonbit/index.js && node src/blood/index.js"
+    "crawl:php": "node src/php/index.js",
+    "crawl:ruby": "node src/ruby/index.js",
+    "crawl:all": "node src/nodejs/index.js && node src/python/index.js && node src/rust/index.js && node src/go/index.js && node src/tauri/index.js && node src/moonbit/index.js && node src/blood/index.js && node src/php/index.js && node src/ruby/index.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0"

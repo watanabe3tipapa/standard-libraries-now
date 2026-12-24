@@ -7,14 +7,14 @@
 
 # standard-libraries-now
 
-Node.js / Python / Rust / Go / Tauri / MoonBit / Blood の標準ライブラリ一覧を毎日自動クロールし、静的サイトとして公開するツールです。
+Node.js / Python / Rust / Go / Tauri / MoonBit / Blood / PHP / Ruby の標準ライブラリ一覧を毎日自動クロールし、静的サイトとして公開するツールです。
 
 公開サイト: <https://watanabe3tipapa.github.io/standard-libraries-now/>
 
 ## 特徴
 
 - **毎日自動クロール** — GitHub Actions が JST 5:00 に起動し、ライブラリデータを自動更新します
-- **7言語・約860モジュール** — Node.js / Python / Rust / Go / Tauri / MoonBit / Blood
+- **9言語・約1000モジュール** — Node.js / Python / Rust / Go / Tauri / MoonBit / Blood / PHP / Ruby
 - **シングルページのドリルダウンUI** — 言語 → カテゴリ → モジュールの順に展開。ネイティブHTML（`<details>` / `<summary>`）のみで実装し、JavaScriptは使用しません
 - **Neo Brutalism デザイン** — フラットなカード、太い黒枠、蛍光アクセントカラー
 

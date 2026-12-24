@@ -1,0 +1,346 @@
+{
+  "language": "ruby",
+  "label": "Ruby",
+  "version": "4.0.10",
+  "updatedAt": "2026-12-24T00:53:49.177Z",
+  "categories": [
+    {
+      "name": "Ruby Standard Library / Libraries",
+      "modules": [
+        {
+          "name": "MakeMakefile",
+          "url": "https://docs.ruby-lang.org/en/4.0/MakeMakefile.html",
+          "description": "A module used to generate a Makefile for C extensions",
+          "status": "stable"
+        },
+        {
+          "name": "RbConfig",
+          "url": "https://docs.ruby-lang.org/en/4.0/RbConfig.html",
+          "description": "Information about your Ruby configuration and build",
+          "status": "stable"
+        },
+        {
+          "name": "Gem",
+          "url": "https://docs.ruby-lang.org/en/4.0/Gem.html",
+          "description": "A package management framework for Ruby",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Ruby Standard Library / Extensions",
+      "modules": [
+        {
+          "name": "Coverage",
+          "url": "https://docs.ruby-lang.org/en/4.0/Coverage.html",
+          "description": "Provides coverage measurement for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "Monitor",
+          "url": "https://docs.ruby-lang.org/en/4.0/Monitor.html",
+          "description": "Provides a reentrant mutex",
+          "status": "stable"
+        },
+        {
+          "name": "ObjectSpace",
+          "url": "https://docs.ruby-lang.org/en/4.0/ObjectSpace.html",
+          "description": "objspace: Extends the ObjectSpace module to add methods for internal statistics",
+          "status": "stable"
+        },
+        {
+          "name": "PTY",
+          "url": "https://docs.ruby-lang.org/en/4.0/PTY.html",
+          "description": "Creates and manages pseudo-terminals",
+          "status": "stable"
+        },
+        {
+          "name": "Ripper",
+          "url": "https://docs.ruby-lang.org/en/4.0/Ripper.html",
+          "description": "Provides an interface for parsing Ruby programs into S-expressions",
+          "status": "stable"
+        },
+        {
+          "name": "Socket",
+          "url": "https://docs.ruby-lang.org/en/4.0/Socket.html",
+          "description": "Accesses underlying OS socket implementations",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Default gems / Libraries",
+      "modules": [
+        {
+          "name": "Bundler",
+          "url": "https://docs.ruby-lang.org/en/4.0/Bundler.html",
+          "description": "Manage your Ruby application’s gem dependencies",
+          "status": "stable"
+        },
+        {
+          "name": "Delegator",
+          "url": "https://docs.ruby-lang.org/en/4.0/Delegator.html",
+          "description": "Provides three abilities to delegate method calls to an object",
+          "status": "stable"
+        },
+        {
+          "name": "DidYouMean",
+          "url": "https://docs.ruby-lang.org/en/4.0/DidYouMean.html",
+          "description": "“Did you mean?” experience in Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "English",
+          "url": "https://docs.ruby-lang.org/en/4.0/English.html",
+          "description": "Provides references to special global variables with less cryptic names",
+          "status": "stable"
+        },
+        {
+          "name": "ERB",
+          "url": "https://docs.ruby-lang.org/en/4.0/ERB.html",
+          "description": "An easy-to-use but powerful templating system for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "ErrorHighlight",
+          "url": "https://docs.ruby-lang.org/en/4.0/ErrorHighlight.html",
+          "description": "Highlight error locations in your code",
+          "status": "stable"
+        },
+        {
+          "name": "FileUtils",
+          "url": "https://docs.ruby-lang.org/en/4.0/FileUtils.html",
+          "description": "Several file utility methods for copying, moving, removing, etc.",
+          "status": "stable"
+        },
+        {
+          "name": "Find",
+          "url": "https://docs.ruby-lang.org/en/4.0/Find.html",
+          "description": "This module supports top-down traversal of a set of file paths",
+          "status": "stable"
+        },
+        {
+          "name": "Forwardable",
+          "url": "https://docs.ruby-lang.org/en/4.0/Forwardable.html",
+          "description": "Provides delegation of specified methods to a designated object",
+          "status": "stable"
+        },
+        {
+          "name": "IPAddr",
+          "url": "https://docs.ruby-lang.org/en/4.0/IPAddr.html",
+          "description": "Provides methods to manipulate IPv4 and IPv6 IP addresses",
+          "status": "stable"
+        },
+        {
+          "name": "OptionParser",
+          "url": "https://docs.ruby-lang.org/en/4.0/OptionParser.html",
+          "description": "Ruby-oriented class for command-line option analysis",
+          "status": "stable"
+        },
+        {
+          "name": "Net::HTTP",
+          "url": "https://docs.ruby-lang.org/en/4.0/Net/HTTP.html",
+          "description": "HTTP client API for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "Open3",
+          "url": "https://docs.ruby-lang.org/en/4.0/Open3.html",
+          "description": "Provides access to stdin, stdout, and stderr when running other programs",
+          "status": "stable"
+        },
+        {
+          "name": "OpenURI",
+          "url": "https://docs.ruby-lang.org/en/4.0/OpenURI.html",
+          "description": "An easy-to-use wrapper for URI::HTTP, URI::HTTPS, and URI::FTP",
+          "status": "stable"
+        },
+        {
+          "name": "PP",
+          "url": "https://docs.ruby-lang.org/en/4.0/PP.html",
+          "description": "Provides a PrettyPrinter for Ruby objects",
+          "status": "stable"
+        },
+        {
+          "name": "PrettyPrint",
+          "url": "https://docs.ruby-lang.org/en/4.0/PrettyPrint.html",
+          "description": "Implements a pretty printing algorithm for readable structure",
+          "status": "stable"
+        },
+        {
+          "name": "Prism",
+          "url": "https://docs.ruby-lang.org/en/4.0/Prism.html",
+          "description": "A portable, error-tolerant Ruby parser",
+          "status": "stable"
+        },
+        {
+          "name": "Resolv",
+          "url": "https://docs.ruby-lang.org/en/4.0/Resolv.html",
+          "description": "Thread-aware DNS resolver library in Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "SecureRandom",
+          "url": "https://docs.ruby-lang.org/en/4.0/SecureRandom.html",
+          "description": "Interface for a secure random number generator",
+          "status": "stable"
+        },
+        {
+          "name": "Shellwords",
+          "url": "https://docs.ruby-lang.org/en/4.0/Shellwords.html",
+          "description": "Manipulates strings with the word parsing rules of the UNIX Bourne shell",
+          "status": "stable"
+        },
+        {
+          "name": "Singleton",
+          "url": "https://docs.ruby-lang.org/en/4.0/Singleton.html",
+          "description": "Implementation of the Singleton pattern for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "Tempfile",
+          "url": "https://docs.ruby-lang.org/en/4.0/Tempfile.html",
+          "description": "A utility class for managing temporary files",
+          "status": "stable"
+        },
+        {
+          "name": "Time",
+          "url": "https://docs.ruby-lang.org/en/4.0/Time.html",
+          "description": "Extends the Time class with methods for parsing and conversion",
+          "status": "stable"
+        },
+        {
+          "name": "Timeout",
+          "url": "https://docs.ruby-lang.org/en/4.0/Timeout.html",
+          "description": "Auto-terminate potentially long-running operations in Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "TmpDir",
+          "url": "https://github.com/ruby/tmpdir",
+          "description": "Extends the Dir class to manage the OS temporary file path",
+          "status": "stable"
+        },
+        {
+          "name": "TSort",
+          "url": "https://docs.ruby-lang.org/en/4.0/TSort.html",
+          "description": "Topological sorting using Tarjan’s algorithm",
+          "status": "stable"
+        },
+        {
+          "name": "UN",
+          "url": "https://github.com/ruby/un",
+          "description": "Utilities to replace common UNIX commands",
+          "status": "stable"
+        },
+        {
+          "name": "URI",
+          "url": "https://docs.ruby-lang.org/en/4.0/URI.html",
+          "description": "A Ruby module providing support for Uniform Resource Identifiers",
+          "status": "stable"
+        },
+        {
+          "name": "YAML",
+          "url": "https://docs.ruby-lang.org/en/4.0/YAML.html",
+          "description": "The Ruby client library for the Psych YAML implementation",
+          "status": "stable"
+        },
+        {
+          "name": "WeakRef",
+          "url": "https://docs.ruby-lang.org/en/4.0/WeakRef.html",
+          "description": "Allows a referenced object to be garbage-collected",
+          "status": "stable"
+        }
+      ]
+    },
+    {
+      "name": "Default gems / Extensions",
+      "modules": [
+        {
+          "name": "Date",
+          "url": "https://docs.ruby-lang.org/en/4.0/Date.html",
+          "description": "Represents dates, with a subclass for dates with time and timezones",
+          "status": "stable"
+        },
+        {
+          "name": "Digest",
+          "url": "https://docs.ruby-lang.org/en/4.0/Digest.html",
+          "description": "Provides a framework for message digest libraries",
+          "status": "stable"
+        },
+        {
+          "name": "Etc",
+          "url": "https://docs.ruby-lang.org/en/4.0/Etc.html",
+          "description": "Provides access to information typically stored in the UNIX /etc directory",
+          "status": "stable"
+        },
+        {
+          "name": "Fcntl",
+          "url": "https://docs.ruby-lang.org/en/4.0/Fcntl.html",
+          "description": "Loads constants defined in the OS fcntl.h C header file",
+          "status": "stable"
+        },
+        {
+          "name": "IO.console",
+          "url": "https://docs.ruby-lang.org/en/4.0/IO.html#method-c-console",
+          "description": "Extensions for the IO class, including IO.console, IO.winsize, etc.",
+          "status": "stable"
+        },
+        {
+          "name": "IO#nonblock",
+          "url": "https://docs.ruby-lang.org/en/4.0/IO.html#method-i-nonblock",
+          "description": "Enable non-blocking mode with IO class.",
+          "status": "stable"
+        },
+        {
+          "name": "IO#wait",
+          "url": "https://docs.ruby-lang.org/en/4.0/IO.html#method-i-wait",
+          "description": "Provides the feature for waiting until IO is readable or writable without blocking.",
+          "status": "stable"
+        },
+        {
+          "name": "JSON",
+          "url": "https://docs.ruby-lang.org/en/4.0/JSON.html",
+          "description": "Implements JavaScript Object Notation for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "OpenSSL",
+          "url": "https://docs.ruby-lang.org/en/4.0/OpenSSL.html",
+          "description": "Provides SSL, TLS, and general-purpose cryptography for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "Pathname",
+          "url": "https://docs.ruby-lang.org/en/4.0/Pathname.html",
+          "description": "Representation of the name of a file or directory on the filesystem",
+          "status": "stable"
+        },
+        {
+          "name": "Psych",
+          "url": "https://docs.ruby-lang.org/en/4.0/Psych.html",
+          "description": "A YAML parser and emitter for Ruby",
+          "status": "stable"
+        },
+        {
+          "name": "StringIO",
+          "url": "https://docs.ruby-lang.org/en/4.0/StringIO.html",
+          "description": "Pseudo-I/O on String objects",
+          "status": "stable"
+        },
+        {
+          "name": "StringScanner",
+          "url": "https://docs.ruby-lang.org/en/4.0/StringScanner.html",
+          "description": "Provides lexical scanning operations on a String",
+          "status": "stable"
+        },
+        {
+          "name": "Zlib",
+          "url": "https://docs.ruby-lang.org/en/4.0/Zlib.html",
+          "description": "Ruby interface for the zlib compression/decompression library",
+          "status": "stable"
+        }
+      ]
+    }
+  ]
+}
