@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.22",
-  "updatedAt": "2026-12-24T23:49:49.058Z",
+  "version": "0.0.23",
+  "updatedAt": "2026-12-25T23:37:00.631Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -64,7 +64,7 @@
         {
           "name": "std.option",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/option.blood",
-          "description": "A value that may be missing, kept as data (a struct field, a map value). A function that can find nothing fails with `std.NotFound` instead of returning `None`.",
+          "description": "A value that may be missing, kept as data (a struct field, a map value) or returned when absence is expected (such as `get_view`, `Vec.find`, or `Iter.next`)...",
           "status": "experimental"
         },
         {
@@ -300,7 +300,7 @@
         {
           "name": "std.rt",
           "url": "https://github.com/anomalyco/blood/tree/dev/std/rt",
-          "description": "std.rt's arena: the per-thread bump pointer every `region { }` hands scratch memory from, plus 1 MiB chained slab segments (`slab_*`). One arena per thread, ...",
+          "description": "std.rt's arena: the per-thread bump pointer every `provide { std.mem.Arena }` block hands scratch memory from, plus 1 MiB chained slab segments (`slab_*`). O...",
           "status": "experimental"
         },
         {
