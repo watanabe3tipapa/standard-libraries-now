@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.24",
-  "updatedAt": "2026-12-26T23:12:53.905Z",
+  "version": "0.0.25",
+  "updatedAt": "2026-12-27T23:22:13.682Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -106,7 +106,7 @@
         {
           "name": "std.soa",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/soa.blood",
-          "description": "Structure-of-Arrays companion derive (`@derive(std.SoA)`). For a non-empty, non-linear struct `T` (including generic structs) with no field-level `@align`, e...",
+          "description": "Structure-of-Arrays companion derive (`@derive(std.SoA)`). For a non-empty, non-linear struct `T` (including generic structs) with no field-level `@align` an...",
           "status": "experimental"
         },
         {
@@ -205,7 +205,7 @@
         },
         {
           "name": "std.cpu",
-          "url": "https://github.com/anomalyco/blood/blob/dev/std/cpu.blood",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/cpu",
           "description": "Runtime CPU feature probes for safe SIMD and kernel dispatch. Each probe inspects the running processor once per compilation unit via an atomic monotonic cac...",
           "status": "experimental"
         },
@@ -247,7 +247,7 @@
         {
           "name": "std.compress",
           "url": "https://github.com/anomalyco/blood/tree/dev/std/compress",
-          "description": "RFC 1950/1951. Raw DEFLATE, zlib, gzip members and PNG share this one decoder, which keeps the output itself as the 32 KiB history. The encoder uses LZ77 has...",
+          "description": "Standard library module std.compress",
           "status": "experimental"
         },
         {
@@ -266,6 +266,17 @@
           "name": "std.hash_fast",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/hash_fast.blood",
           "description": "Fast, non-cryptographic hashes. Do not use them with attacker-controlled inputs. Blood's BLAKE3 implementation in `std.hash` is EARLY PRE-ALPHA and UNAUDITED...",
+          "status": "experimental"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "modules": [
+        {
+          "name": "std.cell",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/cell",
+          "description": "Single-threaded inline interior mutability for owned bitwise values (`std.cell.Cell<T>`). Use `Cell<T>` when state must change through a shared view without ...",
           "status": "experimental"
         }
       ]
@@ -340,7 +351,7 @@
         },
         {
           "name": "std.mime",
-          "url": "https://github.com/anomalyco/blood/blob/dev/std/mime.blood",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/mime",
           "description": "General extension-to-MIME media type lookup (`std.mime`). Maps common file extensions and paths to bare `type/subtype` strings (IANA-registered and conventio...",
           "status": "experimental"
         },
@@ -370,7 +381,7 @@
         },
         {
           "name": "std.utf16",
-          "url": "https://github.com/anomalyco/blood/blob/dev/std/utf16.blood",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/utf16",
           "description": "std.utf16: the lossless UTF-16 / WTF-8 codec. UTF-16 is the code-unit view Windows and the JSON/JS world hand around: a BMP scalar is one `u16`, an astral sc...",
           "status": "experimental"
         },
@@ -399,7 +410,7 @@
         },
         {
           "name": "std.io",
-          "url": "https://github.com/anomalyco/blood/blob/dev/std/io.blood",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/io",
           "description": "Bounded streaming line readers: the line rule of `std.text.lines` (`\\n` ends a line, one `\\r` immediately before `\\n` or EOF dropped, mid-line `\\r` kept) app...",
           "status": "experimental"
         },
