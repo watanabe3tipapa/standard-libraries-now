@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.26",
-  "updatedAt": "2026-12-30T00:59:35.094Z",
+  "version": "0.0.28",
+  "updatedAt": "2026-12-31T00:43:22.270Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -28,7 +28,7 @@
         {
           "name": "std.bytes",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/bytes.blood",
-          "description": "std.bytes: the I/O byte buffer the OS fills in place, and offset views into it. A `Bytes` owns its bytes in a `buf<u8>`; readers only ever see `0..len`, so t...",
+          "description": "std.bytes: the I/O byte buffer the OS fills in place, and offset views into it. A `Bytes` owns its bytes in a `Vec<u8>`; readers only ever see `0..len`, so t...",
           "status": "experimental"
         },
         {
