@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.28",
-  "updatedAt": "2026-12-31T00:43:22.270Z",
+  "version": "0.0.29",
+  "updatedAt": "2027-01-01T01:00:02.016Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -293,7 +293,7 @@
         {
           "name": "std.hot",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/hot.blood",
-          "description": "Owned state shared across hot-reload generations and opaque C-ABI callbacks. Handles are opaque 64-bit `(image_tag28 << 36) | (slot_gen20 << 16) | slot16` to...",
+          "description": "Owned state shared across hot-reload generations and opaque C-ABI callbacks. Handles are opaque 64-bit tokens: a per-table keyed Speck64/128 permutation (fix...",
           "status": "experimental"
         },
         {
