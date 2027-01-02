@@ -1,8 +1,8 @@
 {
   "language": "blood",
   "label": "Blood",
-  "version": "0.0.29",
-  "updatedAt": "2027-01-01T01:00:02.016Z",
+  "version": "0.0.30",
+  "updatedAt": "2027-01-02T00:57:50.278Z",
   "categories": [
     {
       "name": "Collections & Data Structures",
@@ -40,7 +40,7 @@
         {
           "name": "std.gen",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/gen.blood",
-          "description": "std.gen: property-test generation over `std.Tape` through the `@prelude` `std.Gen` service. One `take_tape` / `put_tape` pair wraps each draw step so nested ...",
+          "description": "std.gen: property-test generation over `std.Tape` through the `@prelude` `std.Gen` service. Each draw locks one shared, replayable choice stream, so nested `...",
           "status": "experimental"
         },
         {
@@ -165,7 +165,7 @@
         {
           "name": "std.sim",
           "url": "https://github.com/anomalyco/blood/tree/dev/std/sim",
-          "description": "std.sim.SimHost: deterministic simulation environment driven by one `std.Tape` and one virtual clock. Each stateful store (`SimTapeStore`, `SimClockStore`, `...",
+          "description": "Deterministic in-memory `std.sys.Clock` simulation layer (`std.sys.Clock.Sim`), its control service (`std.sim.Clock`), and the per-scope skew wrapper (`std.s...",
           "status": "experimental"
         },
         {
@@ -278,6 +278,12 @@
           "url": "https://github.com/anomalyco/blood/tree/dev/std/cell",
           "description": "Single-threaded inline interior mutability for owned bitwise values (`std.cell.Cell<T>`). Use `Cell<T>` when state must change through a shared view without ...",
           "status": "experimental"
+        },
+        {
+          "name": "std.debug",
+          "url": "https://github.com/anomalyco/blood/tree/dev/std/debug",
+          "description": "Runtime debugging primitives that observe the calling thread. Functions here read live host execution state without external capabilities, so they are plain ...",
+          "status": "experimental"
         }
       ]
     },
@@ -329,7 +335,7 @@
         {
           "name": "std.tasks",
           "url": "https://github.com/anomalyco/blood/blob/dev/std/tasks.blood",
-          "description": "Structured concurrency: `Tasks`, linear `Task<T, E>`, `CancelToken`, `ScopeFrame`, `Tasks.Deterministic`, `PoolTasks` (work-stealing scheduler layer), `par_m...",
+          "description": "Structured concurrency: `Tasks`, linear `Task<T, E>`, `CancelToken`, `ScopeFrame`, `Tasks.Deterministic`, `Tasks.Live` (work-stealing scheduler layer), `par_...",
           "status": "experimental"
         }
       ]
